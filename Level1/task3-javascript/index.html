@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JavaScript Basics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Workshop sign-up</h1>
+
+<button id="menuBtn" aria-expanded="false">Choose a topic ▾</button>
+<ul id="menu" hidden>
+  <li><button>HTML</button></li>
+  <li><button>CSS</button></li>
+  <li><button>JavaScript</button></li>
+</ul>
+
+<form id="form" novalidate>
+  <label>Name <input id="name"></label><small></small>
+  <label>Email <input id="email" type="email"></label><small></small>
+  <label>Password <input id="password" type="password"></label><small></small>
+  <button>Sign up</button>
+</form>
+
+<dialog id="modal">
+  <p id="message"></p>
+  <button id="close">Close</button>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
